@@ -9,3 +9,5 @@ DerivedData/
 .idea/
 *.app
 !Sources/**/*.app
+config.bat
+node_modules
